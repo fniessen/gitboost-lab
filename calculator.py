@@ -12,3 +12,6 @@ def divide(a, b):
 
 def percentage(value, percent):
     return value * percent / 100
+
+def square(x):
+    return x * x
