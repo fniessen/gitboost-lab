@@ -21,3 +21,6 @@ def cube(x):
 
 def average(values):
     return sum(values) / len(values)
+
+def maximum(values):
+    return max(values)
