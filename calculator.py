@@ -18,3 +18,6 @@ def square(x):
 
 def cube(x):
     return x * x * x
+
+def average(values):
+    return sum(values) / len(values)
